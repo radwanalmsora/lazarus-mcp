@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.radwanalmsora26/lazarus-mcp",
+  "name": "io.github.radwanalmsora/lazarus-mcp",
   "description": "Bring abandoned GitHub projects back to a working build.",
   "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@radwanalmsora26/lazarus-mcp",
+      "identifier": "@radwanalmsora/lazarus-mcp",
       "version": "1.0.0",
       "transport": {
         "type": "stdio"
