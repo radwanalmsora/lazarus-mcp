@@ -1,0 +1,16 @@
+{
+  "name": "@YOUR_NPM_USER/lazarus-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that brings abandoned GitHub projects back to a working build.",
+  "type": "module",
+  "bin": { "lazarus-mcp": "src/index.js" },
+  "files": ["src", "README.md", "LICENSE", "DISCLAIMER.md"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "mcpName": "io.github.YOUR_GITHUB_USER/lazarus-mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/YOUR_GITHUB_USER/lazarus-mcp.git" },
+  "keywords": ["mcp", "model-context-protocol", "ai-agent", "revival", "github-actions"],
+  "author": "Radwan Almsora <retwan.tech@gmail.com>",
+  "license": "MIT",
+  "publishConfig": { "access": "public" }
+}
