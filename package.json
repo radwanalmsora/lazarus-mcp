@@ -4,7 +4,7 @@
   "description": "MCP server that brings abandoned GitHub projects back to a working build.",
   "type": "module",
   "bin": { "lazarus-mcp": "src/index.js" },
-  "files": ["src", "README.md", "LICENSE", "DISCLAIMER.md"],
+  "files": ["src", "README.md", "LICENSE", "DISCLAIMER.md",  "server.json"],
   "engines": { "node": ">=20" },
   "scripts": { "test": "node --test" },
   "mcpName": "io.github.radwanalmsora/lazarus-mcp",
