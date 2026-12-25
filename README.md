@@ -23,7 +23,7 @@ Detection looks at the repository root. See [Languages](docs/LANGUAGES.md).
 Requirements: Node.js 20+ and a GitHub token. There are no dependencies to install.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/lazarus-mcp.git
+git clone https://github.com/radwanalmsora/lazarus-mcp.git
 cd lazarus-mcp && npm test
 ```
 
