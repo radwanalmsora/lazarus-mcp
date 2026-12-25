@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Lazarus" width="100%"></p>
 
+[![Lazarus MCP server](https://mcprush.com/badge/lazarus-mcp/card.svg)](https://mcprush.com/to/lazarus-mcp?ref=badge)
+
 # Lazarus MCP
 
 **Great projects die quietly. Lazarus brings them back.**
